@@ -1,6 +1,6 @@
 # Outputs and generated files
 outputs/
-*.txt
+outputs/*.txt
 *.md.bak
 
 # Python virtual environments
